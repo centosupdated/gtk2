@@ -20,7 +20,7 @@
 Summary: GTK+ graphical user interface library
 Name: gtk2
 Version: 2.24.32
-Release: 4%{?dist}
+Release: 5%{?dist}
 License: LGPLv2+
 Group: System Environment/Libraries
 URL: http://www.gtk.org
@@ -321,7 +321,7 @@ gtk-query-immodules-2.0-%{__isa_bits} --update-cache
 %{_bindir}/gtk-demo
 %{_datadir}/gtk-2.0/demo
 %{_datadir}/gir-1.0
-%{_mandir}/man1/gtk-builder-convert.1.gz
+%{_mandir}/man1/gtk-builder-convert.1*
 
 %files devel-docs
 %{_datadir}/gtk-doc
@@ -330,6 +330,10 @@ gtk-query-immodules-2.0-%{__isa_bits} --update-cache
 %doc tmpdocs/examples
 
 %changelog
+* Tue Jan 12 2020 Tomas Popela <tpopela@redhat.com> - 2.24.32-5.2
+- Fix the flatpak build
+- Resolves: rhbz#1906196
+
 * Thu Aug 02 2018 Petr Viktorin <pviktori@redhat.com> - 2.24.32-3.2
 - Port gtk-builder-convert to Python 3 (#1595827)
 
